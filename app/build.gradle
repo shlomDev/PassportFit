@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' version '8.10.1' }
+android {
+    namespace 'dev.shlom.passportfit'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'dev.shlom.passportfit'
+        minSdk 29
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    sourceSets.main.assets.srcDirs = [rootProject.file('web')]
+}
